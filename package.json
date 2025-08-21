@@ -109,7 +109,7 @@
     "typescript": "^5.4.3",
     "vite": "^5.2.11",
     "vite-plugin-blocklet": "^0.7.9",
-    "vite-plugin-static-copy": "^1.0.5",
+    "vite-plugin-static-copy": "^2.3.2",
     "vite-plugin-svgr": "^4.2.0",
     "zx": "^7.2.3"
   },
