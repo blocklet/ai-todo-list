@@ -111,7 +111,7 @@
     "vite-plugin-blocklet": "^0.7.9",
     "vite-plugin-static-copy": "^1.0.5",
     "vite-plugin-svgr": "^4.2.0",
-    "zx": "^7.2.3"
+    "zx": "^8.8.5"
   },
   "importSort": {
     ".js, .jsx, .mjs": {
